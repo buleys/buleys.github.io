@@ -2,13 +2,23 @@
 body{font-family:"DM Sans",sans-serif;line-height:1.6;font-size:17px}
 a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid #E8714F;outline-offset:3px}
 h1,h2,h3{line-height:1.1;letter-spacing:-.02em;font-family:"Bricolage Grotesque",sans-serif}
-h1 span{color:#F0956F}
+h1 span{color:#EC8A63}
 .btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;background:#E8714F;color:#fff;border:1.5px solid #E8714F;margin:0 8px 8px 0}
 .btn.ghost{background:none;color:inherit;border-color:currentColor}.btn:hover{opacity:.85}
 section{padding:72px 0}h2{font-size:2rem;margin-bottom:28px}
 .res{font-weight:600}.stack{font-size:.85rem;opacity:.7}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+/* tools strip */
+.tools{border-block:1px solid var(--line);background:var(--surface)}
+.tools .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-block:22px}
+.tools p{color:var(--mute);font-size:.9rem}
+.tools ul{display:flex;flex-wrap:wrap;gap:10px 30px;list-style:none;padding:0;font-family:"Bricolage Grotesque";font-weight:600;font-size:1.1rem;color:#55575B}
+
+section{padding:88px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:600;max-width:20ch}
+  
 body{background:#EEEEEC;color:#2B2D30}
 .side{display:flex;align-items:center;justify-content:space-between;max-width:1040px;margin:0 auto;padding:20px 24px}
 .logo{font-family:"Bricolage Grotesque";font-weight:700;font-size:1.3rem;color:#E8714F}
@@ -28,6 +38,16 @@ article h3{font-size:1.25rem}.res{color:#B8472A}
 <p class="role">Data Scientist based in Johannesburg, South Africa</p>
 <p class="lede">I transform complex data into predictive insights and intelligent solutions that drive better business decisions.</p>
 <p class="cta"><a class="btn" href="#work">View my projects</a> <a class="btn ghost" href="resume.pdf">Download résumé</a></p></section>
+
+<div class="tools">
+  <div class="wrap">
+    <p>Tools I use daily</p>
+    <ul>
+      <li>Python</li><li>SQL</li><li>pandas</li><li>scikit-learn</li><li>PyTorch</li><li>Tableau</li>
+    </ul>
+  </div>
+</div>
+  
 <section id="work"><h2>Selected projects</h2><div class="projects">
 <article><h3>Customer Segmentation</h3><p>Used unsupervised ML to identify distinct customer groups — enabling targeted marketing, personalized promotions, and improved retention.</p><p class="res">Applied PCA and three clustering algorithms to uncover meaningful customer patterns with a Silhouette Score of 0.214</p><p class="stack">Python · SQL · Streamlit</p></article>
 <article><h3>Churn Prediction</h3><p>Developed a machine learning solution that can help a bank identify customers at higher risk of churn and support data-driven customer retention strategies.</p><p class="res">53% F1 score on churn predictions</p><p class="stack">Python · Predictive Modeling · Hyperparameter Tuning</p></article>
